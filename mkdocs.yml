@@ -13,10 +13,12 @@ site_description: >-
   Open-source quantum digital twin and QPU emulator with calibrated noise models, density-matrix and
   quantum-trajectory engines, OpenQASM 2/3, native-gate compilation, SABRE routing and benchmark telemetry.
 dev_addr: 127.0.0.1:8088                # not :8000, which the QPUTwin orchestrator uses
-copyright: "© 2026 Koustav Kumar Mondal · koustav@koustavmondal.com · Apache-2.0"
+site_author: Koustav Kumar Mondal
+copyright: "© 2026 Koustav Kumar Mondal · contact@koustavmondal.com · Apache-2.0"
 
 theme:
   name: material
+  custom_dir: overrides                 # SEO: Open Graph cards and schema.org data (overrides/main.html)
   language: en
   font:
     text: Inter
@@ -107,9 +109,18 @@ markdown_extensions:
 
 extra:
   generator: false
+  seo:                                  # read by overrides/main.html
+    image: assets/social-card.jpg
+    image_alt: QPUTwin, calibration-faithful digital twins of seven trapped-ion and superconducting quantum processors
+    app:
+      category: DeveloperApplication
+      os: Linux, macOS, Windows (Docker Compose or Python)
+      license: Apache-2.0
+      about: https://koustavmondal.com/apps/qputwin/
+      keywords: quantum digital twin, QPU emulator, quantum simulator, noise model, OpenQASM, trapped ion, superconducting qubits, SABRE routing, Quantinuum Helios, IonQ Forte, Rigetti Ankaa-3, IQM Emerald, IBM Heron, IBM Nighthawk, Google Willow
   social:
     - icon: material/email
-      link: mailto:koustav@koustavmondal.com
+      link: mailto:contact@koustavmondal.com
       name: Koustav Kumar Mondal
 
 nav:
