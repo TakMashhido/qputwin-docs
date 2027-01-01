@@ -1,9 +1,30 @@
 ---
-title: License and data sources
-description: The Apache-2.0 license terms of QPUTwin and the sources of its packaged calibration data.
+title: Citation, license and data sources
+description: How to cite QPUTwin (arXiv:2612.00700), its Apache-2.0 license terms, and the sources of its packaged calibration data.
 ---
 
-# License & data sources
+# Citation, license & data sources
+
+## Citing QPUTwin
+
+If you use QPUTwin in your research, please cite the QPUTwin paper
+([arXiv:2612.00700](https://arxiv.org/abs/2612.00700)):
+
+```bibtex
+@misc{mondal2026qputwin,
+  title         = {QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors},
+  author        = {Mondal, Koustav Kumar and Buyya, Rajkumar},
+  year          = {2026},
+  eprint        = {2612.00700},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.ET},
+  doi           = {10.48550/arXiv.2612.00700},
+  url           = {https://arxiv.org/abs/2612.00700}
+}
+```
+
+QPUTwin is also the digital-twin backend of [iQuantum2](https://koustavmondal.com/iquantum2-docs/), which simulates
+quantum clouds, quantum networks and fault tolerance around the twins.
 
 ## License
 

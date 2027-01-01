@@ -14,6 +14,7 @@ hide:
 [Get started](getting-started/index.md){ .md-button .md-button--primary }
 [Quick start](getting-started/quickstart.md){ .md-button }
 [Benchmark results](research/benchmarks.md){ .md-button }
+[Read the paper](https://arxiv.org/abs/2612.00700){ .md-button }
 
 *[Koustav Kumar Mondal](https://koustavmondal.com/) · contact@koustavmondal.com*
 
